@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sistema de Gestión de Ventas">
+<title>Sistema de Gestión de Ventas | Proyecto U1</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+:root{--azul:#123456;--turquesa:#087e8b;--claro:#f1f6f8;--texto:#263238}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:"Segoe UI",Arial,sans-serif;color:var(--texto);line-height:1.7}
+p{color:#52616b}
+.custom-nav{background:rgba(18,52,86,.97);box-shadow:0 3px 18px #0002}
+.navbar .nav-link{color:#fff;font-weight:600}.navbar .nav-link:hover{color:#ffd166}
+.hero{padding:145px 0 85px;color:#fff;background:linear-gradient(125deg,#123456,#087e8b)}
+.hero p{color:#ffffffdf}.hero-img{width:100%;max-height:390px;object-fit:cover;border:6px solid #ffffff30;border-radius:24px;box-shadow:0 22px 50px #0003}
+.section{padding:80px 0}.soft{background:var(--claro)}
+.tag{color:var(--turquesa);font-size:.78rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.heading{color:var(--azul);font-weight:800;margin:.5rem 0 1rem}
+.btn{border-radius:10px;font-weight:700;padding:.7rem 1.15rem;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--turquesa);border-color:var(--turquesa)}
+.section-img{width:100%;max-height:430px;object-fit:cover}
+.service-card{height:100%;border:1px solid #e6edf0;border-radius:18px;box-shadow:0 8px 24px #12345610;transition:.25s}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 16px 32px #12345620}
+.service-card .card-body{padding:1.7rem}.service-card h3{color:var(--azul);font-weight:800}
+.service-icon{display:grid;place-items:center;width:56px;height:56px;border-radius:15px;background:var(--turquesa);color:white;font-size:1.5rem}
+.panel,.contact-form{padding:2rem;background:white;border-radius:20px;box-shadow:0 8px 28px #12345612}
+.info{color:white;background:linear-gradient(145deg,var(--azul),var(--turquesa))}.info p{color:#ffffffdf}
+.video{max-width:900px;margin:auto;border-radius:18px;overflow:hidden;box-shadow:0 12px 35px #12345620}
+.detail{display:flex;gap:1rem;align-items:center;margin:1.3rem 0}.detail i{display:grid;place-items:center;width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:#e7f5f5;color:var(--turquesa);font-size:1.3rem}
+.detail a{color:var(--turquesa);text-decoration:none}.detail a:hover{text-decoration:underline}
+.form-control{padding:.8rem;border-radius:10px;border-color:#d8e2e8}.form-control:focus{border-color:var(--turquesa);box-shadow:0 0 0 .2rem #087e8b24}
+footer{padding:45px 0 28px;background:#102b45;color:white}footer p{color:#ffffffbf}.footer-brand{color:white;font-weight:800;font-size:1.3rem;text-decoration:none}
+@media(max-width:991.98px){.hero{text-align:center;padding-top:125px}.hero-actions{justify-content:center}.section{padding:62px 0}}
+@media(max-width:575.98px){.hero{padding:110px 0 55px}.hero h1{font-size:2.1rem}.section{padding:50px 0}.panel,.contact-form{padding:1.3rem}.hero-actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<header id="inicio">
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-nav">
+<div class="container"><a class="navbar-brand fw-bold" href="#inicio"><i class="bi bi-graph-up-arrow me-2"></i>Gestión de Ventas</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir navegación"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li><li class="nav-item"><a class="nav-link" href="#nosotros">Quiénes somos</a></li><li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li><li class="nav-item"><a class="nav-link" href="#beneficios">Beneficios</a></li><li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+</ul></div></div></nav>
+<section class="hero"><div class="container"><div class="row align-items-center g-5">
+<div class="col-lg-7"><span class="text-warning fw-bold small">ORGANIZACIÓN · CONTROL · PRODUCTIVIDAD</span><h1 class="display-4 fw-bold mt-3">Administra tu negocio de forma sencilla y eficiente</h1>
+<p class="lead mt-3">Una plataforma web para gestionar clientes, productos, inventario y ventas desde un solo lugar.</p>
+<div class="d-flex flex-wrap gap-3 mt-4 hero-actions"><a class="btn btn-light btn-lg" href="#servicios">Conocer servicios</a><a class="btn btn-outline-light btn-lg" href="#contacto">Contáctame</a></div>
+<p class="small mt-4 text-white-50">Proyecto académico desarrollado por Danny Banchon.</p></div>
+<div class="col-lg-5"><img class="img-fluid hero-img" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1100&q=85" alt="Panel de análisis y estadísticas empresariales"></div>
+</div></div></section></header>
+<main>
+<section id="nosotros" class="section"><div class="container"><div class="row align-items-center g-5">
+<div class="col-lg-6"><img class="img-fluid rounded-4 shadow section-img" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=85" alt="Equipo colaborando en un proyecto"></div>
+<div class="col-lg-6"><span class="tag">Conócenos</span><h2 class="heading">¿Quiénes somos?</h2>
+<p>Somos un proyecto tecnológico enfocado en el desarrollo de un Sistema de Gestión de Ventas, diseñado para facilitar la administración y el control de las actividades comerciales de pequeños y medianos negocios.</p>
+<p>Nuestra propuesta aprovecha las herramientas informáticas para organizar la información, registrar clientes, administrar productos, controlar el inventario y gestionar las ventas de manera ordenada.</p>
+<p>El objetivo es contribuir a la transformación digital de los negocios, reducir errores en los procesos manuales y facilitar la toma de decisiones mediante una interfaz sencilla e intuitiva.</p><a class="btn btn-primary mt-2" href="#beneficios">Ver beneficios</a></div>
+</div></div></section>
+<section id="servicios" class="section soft"><div class="container"><div class="text-center mb-5"><span class="tag">Lo que ofrece el sistema</span><h2 class="heading">Nuestros servicios</h2><p class="mx-auto" style="max-width:650px">Funcionalidades principales para mantener la información comercial organizada y facilitar las actividades diarias.</p></div>
+<div class="row g-4">
+<div class="col-sm-6 col-lg-4"><article class="card service-card"><div class="card-body"><div class="service-icon"><i class="bi bi-people"></i></div><h3 class="h5 mt-3">Registro de clientes</h3><p>Almacena y consulta los datos de los clientes para mantener un registro organizado.</p></div></article></div>
+<div class="col-sm-6 col-lg-4"><article class="card service-card"><div class="card-body"><div class="service-icon"><i class="bi bi-box-seam"></i></div><h3 class="h5 mt-3">Gestión de productos</h3><p>Facilita el registro, la actualización y la eliminación de productos del negocio.</p></div></article></div>
+<div class="col-sm-6 col-lg-4"><article class="card service-card"><div class="card-body"><div class="service-icon"><i class="bi bi-clipboard-data"></i></div><h3 class="h5 mt-3">Control de inventario</h3><p>Permite revisar las existencias disponibles y mantener un mejor control del stock.</p></div></article></div>
+<div class="col-sm-6 col-lg-4"><article class="card service-card"><div class="card-body"><div class="service-icon"><i class="bi bi-cart-check"></i></div><h3 class="h5 mt-3">Registro de ventas</h3><p>Ayuda a registrar las operaciones comerciales realizadas por el negocio.</p></div></article></div>
+<div class="col-sm-6 col-lg-4"><article class="card service-card"><div class="card-body"><div class="service-icon"><i class="bi bi-bar-chart-line"></i></div><h3 class="h5 mt-3">Reportes de ventas</h3><p>Organiza la información de ventas para facilitar su consulta y análisis.</p></div></article></div>
+<div class="col-sm-6 col-lg-4"><article class="card service-card"><div class="card-body"><div class="service-icon"><i class="bi bi-shield-check"></i></div><h3 class="h5 mt-3">Información organizada</h3><p>Centraliza los datos importantes para apoyar la administración del negocio.</p></div></article></div>
+</div></div></section>
+<section id="beneficios" class="section"><div class="container"><div class="row g-4">
+<div class="col-lg-7"><article class="panel h-100"><span class="tag">Ventajas</span><h2 class="heading">¿Qué beneficios aporta?</h2><div class="row g-3 mt-2">
+<div class="col-md-6"><p><i class="bi bi-check-circle-fill text-success me-2"></i>Mejor organización de la información.</p></div><div class="col-md-6"><p><i class="bi bi-check-circle-fill text-success me-2"></i>Ahorro de tiempo en tareas administrativas.</p></div><div class="col-md-6"><p><i class="bi bi-check-circle-fill text-success me-2"></i>Control de productos e inventario.</p></div><div class="col-md-6"><p><i class="bi bi-check-circle-fill text-success me-2"></i>Consulta ordenada de las ventas.</p></div>
+</div></article></div><div class="col-lg-5"><aside class="panel info h-100"><i class="bi bi-lightbulb display-5"></i><h3 class="h4 mt-3">Nuestra meta</h3><p class="mb-0">Mejorar la eficiencia y el control de las actividades comerciales mediante una solución digital práctica y fácil de utilizar.</p></aside></div>
+</div></div></section>
+<section id="video" class="section soft"><div class="container"><div class="text-center mb-4"><span class="tag">Contenido complementario</span><h2 class="heading">Gestión de ventas en el entorno digital</h2><p>Recurso audiovisual relacionado con la temática del proyecto.</p></div><div class="ratio ratio-16x9 video"><iframe src="https://www.youtube-nocookie.com/embed/AEK4qBr7EIA" title="Video relacionado con gestión de ventas" allowfullscreen loading="lazy"></iframe></div></div></section>
+<section id="contacto" class="section"><div class="container"><div class="row g-5">
+<div class="col-lg-5"><span class="tag">Hablemos</span><h2 class="heading">Contacto</h2><p>Si deseas obtener más información sobre este proyecto académico, puedes comunicarte mediante los siguientes medios.</p>
+<div class="detail"><i class="bi bi-envelope"></i><div><strong>Correo electrónico</strong><a href="mailto:bdan56772@gmail.com">bdan56772@gmail.com</a></div></div>
+<div class="detail"><i class="bi bi-telephone"></i><div><strong>Teléfono</strong><a href="tel:0995436520">0995436520</a></div></div>
+<div class="detail"><i class="bi bi-geo-alt"></i><div><strong>Ubicación</strong><span>Guayaquil, Ecuador</span></div></div>
+<a class="btn btn-outline-primary mt-3" href="https://www.tiktok.com/@danny.b.16.28" target="_blank" rel="noopener noreferrer"><i class="bi bi-tiktok me-2"></i>Visitar TikTok</a></div>
+<div class="col-lg-7"><form class="contact-form" action="mailto:bdan56772@gmail.com" method="post" enctype="text/plain"><h3 class="h4 mb-4">Envíame un mensaje</h3><div class="row g-3">
+<div class="col-md-6"><label class="form-label" for="nombre">Nombre</label><input class="form-control" id="nombre" name="Nombre" type="text" autocomplete="name" required></div>
+<div class="col-md-6"><label class="form-label" for="correo">Correo electrónico</label><input class="form-control" id="correo" name="Correo" type="email" autocomplete="email" required></div>
+<div class="col-12"><label class="form-label" for="asunto">Asunto</label><input class="form-control" id="asunto" name="Asunto" type="text" required></div>
+<div class="col-12"><label class="form-label" for="mensaje">Mensaje</label><textarea class="form-control" id="mensaje" name="Mensaje" rows="5" required></textarea></div>
+<div class="col-12"><button class="btn btn-primary btn-lg" type="submit"><i class="bi bi-send me-2"></i>Enviar mensaje</button></div>
+</div><small class="text-secondary d-block mt-3">Nota: este formulario abre el programa de correo configurado en el dispositivo; no almacena mensajes en un servidor.</small></form></div>
+</div></div></section>
+</main>
+<footer><div class="container text-center"><a class="footer-brand" href="#inicio"><i class="bi bi-graph-up-arrow me-2"></i>Gestión de Ventas</a><p class="mb-1">Desarrollado por: Danny Banchon</p><p class="mb-1">Asignatura: Desarrollo de Aplicaciones Web</p><p class="mb-1">Proyecto Integrador - Unidad 1 · Año 2026</p><hr class="border-light opacity-25"><p class="small mb-0">© 2026. Proyecto académico.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
